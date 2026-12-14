@@ -1,0 +1,6 @@
+# Python 3.11 or newer
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4   # cohen_kappa_score
+plotly>=6,<8        # the website draws figures with Plotly.js 4.x, which matches Plotly Python 6-7
+jupyterlab>=4

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "pm2-5-anomaly-3-multivariate",
+  "title": "PM2.5 Anomaly #3 · Multivariate",
+  "subtitle": "Detecting Suspicious PM2.5 Data: Multivariate Methods",
+  "theme": "air",
+  "date": "2026-12-07",
+  "repo": "https://github.com/NoPlasticWaste/pm25-anomaly-comparison",
+  "sample_data": false,
+  "summary": "TODO: two or three sentences: the question, the data, the main finding.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Background",
+      "paragraphs": [
+        "TODO"
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Objectives",
+      "paragraphs": [
+        "TODO"
+      ]
+    },
+    {
+      "type": "metrics",
+      "id": "key-numbers",
+      "items": []
+    },
+    {
+      "type": "section",
+      "heading": "Data and methods",
+      "paragraphs": [
+        "TODO"
+      ]
+    },
+    {
+      "type": "section",
+      "id": "results",
+      "heading": "Results",
+      "paragraphs": [
+        "TODO"
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Limitations",
+      "paragraphs": [
+        "TODO"
+      ]
+    },
+    {
+      "type": "references",
+      "items": [
+        "TODO"
+      ]
+    }
+  ]
+}
