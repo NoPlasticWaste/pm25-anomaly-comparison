@@ -15,6 +15,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Local secrets and system files
+.claude
 .env
 .DS_Store
 Thumbs.db
